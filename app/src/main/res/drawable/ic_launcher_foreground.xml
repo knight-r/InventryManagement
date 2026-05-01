@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    App logo foreground — medical cross (bold) + three receipt lines below.
+    Viewport 108×108, content kept inside the 72dp adaptive-icon safe zone (18–90).
+
+    Cross:   horizontal bar x38-70, y38-50  |  vertical bar x48-60, y28-60
+    Lines:   three white bars beneath the cross, shortest on the right to
+             suggest a receipt/bill trailing off.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Medical cross -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,28 L60,28 L60,38 L70,38 L70,50 L60,50 L60,60
+                          L48,60 L48,50 L38,50 L38,38 L48,38 Z"/>
+
+    <!-- Bill / inventory lines -->
+    <path
+        android:fillColor="#BBFFFFFF"
+        android:pathData="M34,68 L74,68 L74,72 L34,72 Z"/>
+    <path
+        android:fillColor="#BBFFFFFF"
+        android:pathData="M34,76 L74,76 L74,80 L34,80 Z"/>
+    <path
+        android:fillColor="#BBFFFFFF"
+        android:pathData="M34,84 L60,84 L60,88 L34,88 Z"/>
+
+</vector>
